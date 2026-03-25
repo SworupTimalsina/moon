@@ -26,18 +26,18 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <section className="bg-[#deecea] py-20 md:py-28">
+    <section className="bg-[#f5f5f3] py-20 md:py-28">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-black/45">
             Projects
           </p>
 
-          <h1 className="font-serif text-4xl leading-none text-slate-950 sm:text-5xl md:text-6xl">
+          <h1 className="font-serif text-4xl leading-none text-black sm:text-5xl md:text-6xl">
             Selected work and premium digital case studies
           </h1>
 
-          <p className="mt-5 text-base leading-8 text-slate-600 md:text-lg">
+          <p className="mt-5 text-base leading-8 text-black/65 md:text-lg">
             A showcase of thoughtful, elevated work Moon Technology is built to
             deliver.
           </p>
@@ -47,7 +47,7 @@ export default function ProjectsPage() {
           {projects.map((project) => (
             <article
               key={project.title}
-              className="overflow-hidden rounded-[32px] border border-black/8 bg-white/60 shadow-[0_10px_30px_rgba(11,13,18,0.06)]"
+              className="overflow-hidden rounded-[32px] border border-black/10 bg-white/75 shadow-[0_10px_30px_rgba(0,0,0,0.06)]"
             >
               <div className="grid gap-0 lg:grid-cols-[1.05fr_0.95fr]">
                 <div className="relative min-h-[280px]">
@@ -55,16 +55,16 @@ export default function ProjectsPage() {
                     src={project.image}
                     alt={project.title}
                     fill
-                    className="object-cover"
+                    className="object-cover grayscale"
                   />
                 </div>
 
                 <div className="p-7 md:p-10">
-                  <h2 className="font-serif text-3xl leading-tight text-slate-950 md:text-4xl">
+                  <h2 className="font-serif text-3xl leading-tight text-black md:text-4xl">
                     {project.title}
                   </h2>
 
-                  <p className="mt-5 text-base leading-8 text-slate-600">
+                  <p className="mt-5 text-base leading-8 text-black/65">
                     {project.description}
                   </p>
 
@@ -72,7 +72,7 @@ export default function ProjectsPage() {
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-full border border-black/10 bg-white/60 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-600"
+                        className="rounded-full border border-black/10 bg-white px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-black/65"
                       >
                         {tag}
                       </span>

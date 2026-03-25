@@ -26,13 +26,13 @@ const testimonials = [
 
 export function TestimonialsSection() {
   return (
-    <section className="bg-[#deecea] py-20 md:py-28">
+    <section className="bg-[#f5f5f3] py-20 md:py-28">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-black/45">
             Testimonials
           </p>
-          <h2 className="font-serif text-4xl leading-none text-slate-950 sm:text-5xl md:text-6xl">
+          <h2 className="font-serif text-4xl leading-none text-black sm:text-5xl md:text-6xl">
             Feedback from our long-term clients
           </h2>
         </div>
@@ -41,13 +41,13 @@ export function TestimonialsSection() {
           {testimonials.map((item, index) => (
             <article
               key={item.name}
-              className={`rounded-[28px] border border-black/8 bg-white/55 p-7 shadow-[0_10px_30px_rgba(11,13,18,0.06)] backdrop-blur-sm md:p-8 ${
+              className={`rounded-[28px] border border-black/10 bg-white/75 p-7 shadow-[0_10px_30px_rgba(0,0,0,0.06)] backdrop-blur-sm md:p-8 ${
                 index === 0 ? "lg:col-span-2" : ""
               }`}
             >
-              <div className="mb-6 text-6xl leading-none text-violet-500">“</div>
+              <div className="mb-6 text-6xl leading-none text-black/25">“</div>
 
-              <p className="max-w-3xl font-serif text-3xl leading-tight text-slate-950 md:text-4xl">
+              <p className="max-w-3xl font-serif text-3xl leading-tight text-black md:text-4xl">
                 {item.quote}
               </p>
 
@@ -58,13 +58,13 @@ export function TestimonialsSection() {
                     alt={item.name}
                     width={72}
                     height={72}
-                    className="h-[72px] w-[72px] object-cover"
+                    className="h-[72px] w-[72px] object-cover grayscale"
                   />
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-slate-950">{item.name}</h4>
-                  <p className="text-sm text-slate-600">{item.role}</p>
+                  <h4 className="font-semibold text-black">{item.name}</h4>
+                  <p className="text-sm text-black/65">{item.role}</p>
                 </div>
               </div>
             </article>

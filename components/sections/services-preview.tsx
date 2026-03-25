@@ -72,22 +72,22 @@ export function ServicesPreview() {
     activeTab === "Core Services" ? services.slice(0, 6) : services.slice(2, 8);
 
   return (
-    <section className="bg-[#deecea] py-20 md:py-28">
+    <section className="bg-[#f5f5f3] py-20 md:py-28">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-black/45">
             What we do
           </p>
-          <h2 className="font-serif text-4xl leading-none text-slate-950 sm:text-5xl md:text-6xl">
+          <h2 className="font-serif text-4xl leading-none text-black sm:text-5xl md:text-6xl">
             Services shaped for modern growth
           </h2>
-          <p className="mt-5 text-base leading-8 text-slate-600 md:text-lg">
+          <p className="mt-5 text-base leading-8 text-black/65 md:text-lg">
             A premium service experience inspired by strategy, speed, design
             clarity, and scalable engineering.
           </p>
         </div>
 
-        <div className="mt-12 rounded-[34px] bg-[#0f1218] p-6 shadow-[0_10px_40px_rgba(16,24,40,0.08)] md:p-10">
+        <div className="mt-12 rounded-[34px] bg-black p-6 shadow-[0_10px_40px_rgba(0,0,0,0.08)] md:p-10">
           <div className="mx-auto flex w-fit flex-wrap items-center justify-center rounded-full border border-white/10 bg-white/5 p-1">
             {tabs.map((tab) => (
               <button
@@ -95,7 +95,7 @@ export function ServicesPreview() {
                 onClick={() => setActiveTab(tab)}
                 className={`rounded-full px-5 py-3 text-sm transition ${
                   activeTab === tab
-                    ? "bg-white/10 text-white"
+                    ? "bg-white text-black"
                     : "text-white/60 hover:text-white"
                 }`}
               >
@@ -111,10 +111,10 @@ export function ServicesPreview() {
               return (
                 <div
                   key={service.title}
-                  className="rounded-[28px] border border-white/8 bg-white/[0.03] p-6 transition duration-300 hover:-translate-y-1 hover:bg-white/[0.05]"
+                  className="rounded-[28px] border border-white/10 bg-white/[0.04] p-6 transition duration-300 hover:-translate-y-1 hover:bg-white/[0.07]"
                 >
-                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-blue-600 to-cyan-400 shadow-[0_0_40px_rgba(80,90,255,0.35)]">
-                    <Icon className="h-5 w-5 text-white" />
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-black shadow-[0_0_20px_rgba(255,255,255,0.08)]">
+                    <Icon className="h-5 w-5" />
                   </div>
 
                   <h3 className="text-xl font-semibold text-white">

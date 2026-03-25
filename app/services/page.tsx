@@ -62,18 +62,18 @@ const services = [
 
 export default function ServicesPage() {
   return (
-    <section className="bg-[#deecea] py-20 md:py-28">
+    <section className="bg-[#f5f5f3] py-20 md:py-28">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.22em] text-black/45">
             Services
           </p>
 
-          <h1 className="font-serif text-4xl leading-none text-slate-950 sm:text-5xl md:text-6xl">
+          <h1 className="font-serif text-4xl leading-none text-black sm:text-5xl md:text-6xl">
             Digital services built with elegance and precision
           </h1>
 
-          <p className="mt-5 text-base leading-8 text-slate-600 md:text-lg">
+          <p className="mt-5 text-base leading-8 text-black/65 md:text-lg">
             Everything you need to launch, improve, and scale your digital
             presence with confidence.
           </p>
@@ -86,17 +86,17 @@ export default function ServicesPage() {
             return (
               <article
                 key={service.title}
-                className="rounded-[28px] border border-black/8 bg-white/55 p-7 shadow-[0_10px_30px_rgba(11,13,18,0.06)] backdrop-blur-sm"
+                className="rounded-[28px] border border-black/10 bg-white/75 p-7 shadow-[0_10px_30px_rgba(0,0,0,0.06)] backdrop-blur-sm"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-blue-600 to-cyan-400 shadow-[0_0_40px_rgba(80,90,255,0.35)]">
-                  <Icon className="h-5 w-5 text-white" />
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-black text-white">
+                  <Icon className="h-5 w-5" />
                 </div>
 
-                <h3 className="text-2xl font-semibold text-slate-950">
+                <h3 className="text-2xl font-semibold text-black">
                   {service.title}
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-slate-600">
+                <p className="mt-4 text-sm leading-7 text-black/65">
                   {service.description}
                 </p>
               </article>
