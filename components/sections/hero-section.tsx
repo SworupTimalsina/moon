@@ -1,23 +1,29 @@
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden bg-black text-white">
-      <div className="mx-auto flex min-h-[88vh] w-full max-w-7xl flex-col items-center justify-center px-4 py-28 text-center sm:px-6 lg:px-8">
-        <p className="mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-white/50">
-          Premium Software Studio & Digital Agency
+    <section className="relative min-h-screen overflow-hidden text-white">
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/hero-tech-bg.png')" }}
+      />
+
+      <div className="absolute inset-0 bg-black/58" />
+
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.08),transparent_35%),linear-gradient(to_bottom,rgba(0,0,0,0.15),rgba(0,0,0,0.55),rgba(0,0,0,0.82))]" />
+
+      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-7xl flex-col items-center justify-center px-4 pb-24 pt-32 text-center sm:px-6 md:pt-36 lg:px-8">
+        <p className="mb-6 text-[11px] font-semibold uppercase tracking-[0.35em] text-white/55 sm:text-xs">
+          Innovating the Future with Technology
         </p>
 
         <h1 className="max-w-5xl font-serif text-5xl leading-[0.95] sm:text-6xl md:text-7xl lg:text-[88px]">
-          Smart products.
+          Where Ideas
           <br />
-          Flexible tech.
-          <br />
-          Higher <span className="italic text-white/80">impact.</span>
+          Meets <span className="italic text-white/80">Code.</span>
         </h1>
 
-        <p className="mt-7 max-w-2xl text-base leading-8 text-white/70 md:text-lg">
-          Moon Technology crafts modern websites, digital products, and custom
-          software experiences that help ambitious brands launch beautifully and
-          grow with confidence.
+        <p className="mt-7 max-w-2xl text-base leading-8 text-white/72 md:text-lg">
+        Moon Technology builds modern, scalable, and innovative digital solutions. 
+        We create web applications, mobile apps, and custom software for clients around the world.
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
@@ -30,7 +36,7 @@ export function HeroSection() {
 
           <a
             href="/projects"
-            className="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/5 px-7 py-4 text-sm font-medium text-white/90 backdrop-blur-md transition hover:bg-white/10"
+            className="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/6 px-7 py-4 text-sm font-medium text-white/90 backdrop-blur-md transition hover:bg-white/10"
           >
             Explore our work
           </a>
