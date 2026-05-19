@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer";
 
 export const metadata: Metadata = {
   title: "Moon Technology",
-  description: "Premium digital agency website for Moon Technology",
+  description: "Premium website for Moon Technology",
 };
 
 export default function RootLayout({
